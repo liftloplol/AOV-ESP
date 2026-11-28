@@ -1,0 +1,30 @@
+name: AOVHack
+options:
+  bundleIdPrefix: com.liftloplol
+  deploymentTarget:
+    iOS: "18.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    IPHONEOS_DEPLOYMENT_TARGET: "18.0"
+targets:
+  AOVHack:
+    type: application
+    platform: iOS
+    sources:
+      - path: AOVHack
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.liftloplol.aovhack
+        PRODUCT_NAME: AOV Hack
+        INFOPLIST_KEY_CFBundleDisplayName: AOV Hack
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Automatic
+        SWIFT_VERSION: "5.0"
+    info:
+      path: AOVHack/Info.plist
+      properties:
+        UILaunchScreen: {}
+        UIUserInterfaceStyle: Dark
